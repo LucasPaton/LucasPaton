@@ -25,7 +25,7 @@ Coletor concorrente de telemetria MikroTik com watchdog e painel em tempo real.
 ## 🎓 Faculdade e cursos
 
 - [GOMOS](https://github.com/LucasPaton/TrabalhoFinalWebVasco): rede social de treino em PHP MVC (técnico, CEET Vasco Coutinho)
-- [Laboratório de redes](https://github.com/LucasPaton/ProjetoMarcio): topologia com Containerlab
+- [Laboratório de redes](https://github.com/LucasPaton/lab-containerlab-redes): topologia com Containerlab
 - Também participei de [análise de dados com ML](https://github.com/MatheusPas/NotebooksC3Analise)
 
 ## 🚧 Em construção
