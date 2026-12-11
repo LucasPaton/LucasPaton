@@ -63,14 +63,20 @@ automação e monitoramento de roteadores MikroTik.
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
 
+**Jogos**
+
+<img src="https://skillicons.dev/icons?i=unity,cs" />
+
 ---
 
 ## Experiência
 
 | Período | Cargo | Empresa |
 |:---|:---|:---|
-| jun 2026 – atual | Analista de Operações e Redes Jr. | **Wibag** |
-| nov 2025 – jun 2026 | Estagiário de Operações e Redes | **Wibag** |
+| jun 2026 – atual | Analista de Operações e Redes Jr.<br/><sub>Roteadores MikroTik, telemetria de frota e sistemas internos</sub> | **Wibag** |
+| nov 2025 – jun 2026 | Estagiário de Operações e Redes<br/><sub>Operação de rede e configuração de roteadores MikroTik</sub> | **Wibag** |
+| 6 meses | Estagiário de TI<br/><sub>Manutenção de equipamentos, atendimento de chamados e participação em programas internos</sub> | **Tribunal de Contas** |
+| 6 meses | Desenvolvedor de Jogos<br/><sub>Desenvolvimento de jogos em C# com Unity</sub> | **Mayouma Studio** |
 
 ---
 
