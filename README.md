@@ -86,16 +86,18 @@ automação e monitoramento de roteadores MikroTik.
 |---|---|---|
 | [Portal Acadêmico](https://github.com/LucasPaton/portal-academico) | Sistema completo com papéis, regras de aprovação, testes, CI e Docker | Next.js · TypeScript · PostgreSQL |
 | [Assistente de medicamentos UBS](https://github.com/MatheusPas/Projeto_Integrador4_AV_de_UBS) · [no ar](https://assistente-ubs-vitoria.onrender.com) | IA com RAG, testes, CI e deploy. Fui o maior contribuidor | Python · FastAPI · LLM |
-| [Laboratório de redes](https://github.com/LucasPaton/lab-containerlab-redes) · [resultados](https://lucaspaton.github.io/lab-containerlab-redes/) | Rede roteada com NAT, testada no CI | Containerlab · Linux |
+| [Telemetria de frota MikroTik](https://github.com/LucasPaton/telemetria-mikrotik-demo) | Coletor concorrente com watchdog, simulador de roteadores e painel em tempo real | Python · FastAPI · PostgreSQL |
+| [Laboratório de redes](https://github.com/LucasPaton/lab-containerlab-redes) · [resultados](https://lucaspaton.github.io/lab-containerlab-redes/) | Roteamento, NAT, desempenho e falhas, com 11 testes no CI | Containerlab · Linux |
+| [Sistema de OS para oficina](https://github.com/LucasPaton/oficina-os-demo) | Versão demo de um sistema em produção numa oficina real | Python · Flask · Docker |
 | [Just Dance AI](https://github.com/MatheusPas/JustDance-AI---DeepLearn) | Visão computacional em tempo real | Unity · C# · MediaPipe |
 | [C3_BI](https://github.com/LucasPaton/C3_BI) | Data Warehouse e ETL de COVID-19 no ES | Python · PostgreSQL · Streamlit |
-| [SistemaWebB](https://github.com/LucasPaton/SistemaWebB) | Front-end online | React · TypeScript · Tailwind |
+| [SistemaWebB](https://github.com/LucasPaton/SistemaWebB) · [no ar](https://sistema-web-b.vercel.app) | Front-end que cruza dados de uma planilha no navegador | React · TypeScript · Tailwind |
 
 ### No trabalho (código privado)
 
 **Wibag System**: plataforma interna de frota, telemetria, manutenção e estoque.
 Coletor concorrente de telemetria MikroTik com watchdog e painel em tempo real.
-*(estudo de caso em breve)*
+A versão aberta, escrita do zero, está em [telemetria-mikrotik-demo](https://github.com/LucasPaton/telemetria-mikrotik-demo).
 
 ### Faculdade e cursos
 
