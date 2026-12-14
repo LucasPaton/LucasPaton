@@ -86,6 +86,7 @@ automação e monitoramento de roteadores MikroTik.
 |---|---|---|
 | [Portal Acadêmico](https://github.com/LucasPaton/portal-academico) | Sistema completo com papéis, regras de aprovação, testes, CI e Docker | Next.js · TypeScript · PostgreSQL |
 | [Assistente de medicamentos UBS](https://github.com/MatheusPas/Projeto_Integrador4_AV_de_UBS) · [no ar](https://assistente-ubs-vitoria.onrender.com) | IA com RAG, testes, CI e deploy. Fui o maior contribuidor | Python · FastAPI · LLM |
+| [Banco de dados de provedor](https://github.com/LucasPaton/postgres-provedor-rede) | Topologia em grafo com CTE recursiva, métricas particionadas com BRIN, p95, RLS e auditoria, com 57 testes no CI | PostgreSQL · PL/pgSQL |
 | [Telemetria de frota MikroTik](https://github.com/LucasPaton/telemetria-mikrotik-demo) | Coletor concorrente com watchdog, simulador de roteadores e painel em tempo real | Python · FastAPI · PostgreSQL |
 | [Laboratório de redes](https://github.com/LucasPaton/lab-containerlab-redes) · [resultados](https://lucaspaton.github.io/lab-containerlab-redes/) | Roteamento, NAT, desempenho e falhas, com 11 testes no CI | Containerlab · Linux |
 | [Sistema de OS para oficina](https://github.com/LucasPaton/oficina-os-demo) | Versão demo de um sistema em produção numa oficina real | Python · Flask · Docker |
