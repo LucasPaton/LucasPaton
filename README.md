@@ -26,6 +26,7 @@ automação e monitoramento de roteadores MikroTik.
     <td valign="top">
       Configuração e automação de roteadores MikroTik RouterOS<br/>
       Telemetria de frota com coletor concorrente e watchdog<br/>
+      Monitoramento com Zabbix e Grafana (agente e SNMP)<br/>
       Firmware de módulos e Raspberry Pi em campo<br/>
       Laboratórios de rede testados em CI (Containerlab)
     </td>
@@ -33,6 +34,7 @@ automação e monitoramento de roteadores MikroTik.
       Sistemas internos em PHP, Python e TypeScript<br/>
       PostgreSQL e MySQL, modelagem e ETL<br/>
       Next.js com testes, CI e Docker<br/>
+      Automação com n8n e IA (LLM com plano B por regras)<br/>
       IA aplicada com RAG em produção
     </td>
   </tr>
@@ -41,8 +43,9 @@ automação e monitoramento de roteadores MikroTik.
 ### Atualmente
 
 - Evoluindo o **Wibag System**, plataforma interna de frota, telemetria, manutenção e estoque
-- Construindo o [Portal Acadêmico](https://github.com/LucasPaton/portal-academico): Next.js, PostgreSQL e Docker, com chamada, notas e boletim
-- Preparando demos abertas de telemetria MikroTik e de ordens de serviço
+- Construindo projetos abertos que provam na prática o que uso no dia a dia:
+  automação com n8n e IA, monitoramento com Zabbix e Grafana e, em seguida,
+  API com fila na AWS, help desk com GLPI (ITIL) e painéis em Power BI
 
 ---
 
@@ -58,6 +61,15 @@ automação e monitoramento de roteadores MikroTik.
 
 ![MikroTik](https://img.shields.io/badge/MikroTik%20RouterOS-0F1D2E?style=flat-square&logo=mikrotik&logoColor=2DD4BF)
 ![Containerlab](https://img.shields.io/badge/Containerlab-0F1D2E?style=flat-square)
+![Zabbix](https://img.shields.io/badge/Zabbix-0F1D2E?style=flat-square)
+![Grafana](https://img.shields.io/badge/Grafana-0F1D2E?style=flat-square&logo=grafana&logoColor=2DD4BF)
+![SNMP](https://img.shields.io/badge/SNMP-0F1D2E?style=flat-square)
+
+**Automação e IA**
+
+![n8n](https://img.shields.io/badge/n8n-0F1D2E?style=flat-square&logo=n8n&logoColor=2DD4BF)
+![LLM](https://img.shields.io/badge/LLM%20%C2%B7%20RAG-0F1D2E?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-0F1D2E?style=flat-square&logo=ollama&logoColor=2DD4BF)
 
 **Front-end**
 
