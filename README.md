@@ -44,7 +44,8 @@ automação e monitoramento de roteadores MikroTik.
 
 - Evoluindo o **Wibag System**, plataforma interna de frota, telemetria, manutenção e estoque
 - Construindo projetos abertos que provam na prática o que uso no dia a dia:
-  automação com n8n e IA, monitoramento com Zabbix e Grafana e, em seguida,
+  [TriagIA](https://github.com/LucasPaton/triagia-chamados-n8n) (automação com n8n e IA),
+  [NOCturno](https://github.com/LucasPaton/nocturno-monitoramento-zabbix) (monitoramento com Zabbix e Grafana) e, em seguida,
   API com fila na AWS, help desk com GLPI (ITIL) e painéis em Power BI
 
 ---
@@ -99,6 +100,8 @@ automação e monitoramento de roteadores MikroTik.
 | [Portal Acadêmico](https://github.com/LucasPaton/portal-academico) | Sistema completo com papéis, regras de aprovação, testes, CI e Docker | Next.js · TypeScript · PostgreSQL |
 | [Assistente de medicamentos UBS](https://github.com/MatheusPas/Projeto_Integrador4_AV_de_UBS) · [no ar](https://assistente-ubs-vitoria.onrender.com) | IA com RAG, testes, CI e deploy. Fui o maior contribuidor | Python · FastAPI · LLM |
 | [Banco de dados de provedor](https://github.com/LucasPaton/postgres-provedor-rede) | Topologia em grafo com CTE recursiva, métricas particionadas com BRIN, p95, RLS e auditoria, com 57 testes no CI | PostgreSQL · PL/pgSQL |
+| [NOCturno](https://github.com/LucasPaton/nocturno-monitoramento-zabbix) | Monitoramento estilo NOC: hosts cadastrados pela API a partir de inventário, agente e SNMP, painel no Grafana e teste de ponta a ponta no CI | Zabbix · Grafana · Python · Docker |
+| [TriagIA](https://github.com/LucasPaton/triagia-chamados-n8n) | Triagem de chamados: webhook no n8n, classificação por LLM com plano B por regras e escalonamento automático, testado de ponta a ponta no CI | n8n · Python · FastAPI |
 | [Telemetria de frota MikroTik](https://github.com/LucasPaton/telemetria-mikrotik-demo) | Coletor concorrente com watchdog, simulador de roteadores e painel em tempo real | Python · FastAPI · PostgreSQL |
 | [Laboratório de redes](https://github.com/LucasPaton/lab-containerlab-redes) · [resultados](https://lucaspaton.github.io/lab-containerlab-redes/) | Roteamento, NAT, desempenho e falhas, com 11 testes no CI | Containerlab · Linux |
 | [Sistema de OS para oficina](https://github.com/LucasPaton/oficina-os-demo) | Versão demo de um sistema em produção numa oficina real | Python · Flask · Docker |
