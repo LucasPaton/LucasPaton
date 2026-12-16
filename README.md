@@ -45,8 +45,11 @@ automação e monitoramento de roteadores MikroTik.
 - Evoluindo o **Wibag System**, plataforma interna de frota, telemetria, manutenção e estoque
 - Construindo projetos abertos que provam na prática o que uso no dia a dia:
   [TriagIA](https://github.com/LucasPaton/triagia-chamados-n8n) (automação com n8n e IA),
-  [NOCturno](https://github.com/LucasPaton/nocturno-monitoramento-zabbix) (monitoramento com Zabbix e Grafana) e, em seguida,
-  API com fila na AWS, help desk com GLPI (ITIL) e painéis em Power BI
+  [NOCturno](https://github.com/LucasPaton/nocturno-monitoramento-zabbix) (monitoramento com Zabbix e Grafana),
+  [ReFila](https://github.com/LucasPaton/refila-pedidos-aws) (API com fila na AWS),
+  [SuporTI](https://github.com/LucasPaton/suporti-helpdesk-glpi) (help desk com GLPI e ITIL) e
+  [FibraBI](https://github.com/LucasPaton/fibrabi-banda-larga-powerbi) (dados abertos em Power BI)
+- Estudando para as certificações AWS Cloud Practitioner e ITIL 4 Foundation
 
 ---
 
@@ -71,6 +74,12 @@ automação e monitoramento de roteadores MikroTik.
 ![n8n](https://img.shields.io/badge/n8n-0F1D2E?style=flat-square&logo=n8n&logoColor=2DD4BF)
 ![LLM](https://img.shields.io/badge/LLM%20%C2%B7%20RAG-0F1D2E?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-0F1D2E?style=flat-square&logo=ollama&logoColor=2DD4BF)
+
+**Cloud, dados e serviços**
+![AWS](https://img.shields.io/badge/AWS%20SQS-0F1D2E?style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-0F1D2E?style=flat-square&logo=terraform&logoColor=2DD4BF)
+![Power BI](https://img.shields.io/badge/Power%20BI-0F1D2E?style=flat-square)
+![GLPI](https://img.shields.io/badge/GLPI%20%C2%B7%20ITIL-0F1D2E?style=flat-square)
 
 **Front-end**
 
@@ -102,6 +111,9 @@ automação e monitoramento de roteadores MikroTik.
 | [Banco de dados de provedor](https://github.com/LucasPaton/postgres-provedor-rede) | Topologia em grafo com CTE recursiva, métricas particionadas com BRIN, p95, RLS e auditoria, com 57 testes no CI | PostgreSQL · PL/pgSQL |
 | [NOCturno](https://github.com/LucasPaton/nocturno-monitoramento-zabbix) | Monitoramento estilo NOC: hosts cadastrados pela API a partir de inventário, agente e SNMP, painel no Grafana e teste de ponta a ponta no CI | Zabbix · Grafana · Python · Docker |
 | [TriagIA](https://github.com/LucasPaton/triagia-chamados-n8n) | Triagem de chamados: webhook no n8n, classificação por LLM com plano B por regras e escalonamento automático, testado de ponta a ponta no CI | n8n · Python · FastAPI |
+| [ReFila](https://github.com/LucasPaton/refila-pedidos-aws) | API de pedidos com fila SQS: worker com novas tentativas, fila de falhas (DLQ) e processamento sem duplicar, Terraform e teste de ponta a ponta no CI | Python · FastAPI · AWS SQS · PostgreSQL |
+| [SuporTI](https://github.com/LucasPaton/suporti-helpdesk-glpi) | Help desk com GLPI seguindo ITIL: categorias, N1/N2, SLA e base de conhecimento configurados pela API a partir de um arquivo versionado | GLPI · ITIL · Python · Docker |
+| [FibraBI](https://github.com/LucasPaton/fibrabi-banda-larga-powerbi) | Banda larga fixa no ES com dados abertos da Anatel: ETL em Python, modelo estrela, Power Query e medidas DAX | Power BI · DAX · Python |
 | [Telemetria de frota MikroTik](https://github.com/LucasPaton/telemetria-mikrotik-demo) | Coletor concorrente com watchdog, simulador de roteadores e painel em tempo real | Python · FastAPI · PostgreSQL |
 | [Laboratório de redes](https://github.com/LucasPaton/lab-containerlab-redes) · [resultados](https://lucaspaton.github.io/lab-containerlab-redes/) | Roteamento, NAT, desempenho e falhas, com 11 testes no CI | Containerlab · Linux |
 | [Sistema de OS para oficina](https://github.com/LucasPaton/oficina-os-demo) | Versão demo de um sistema em produção numa oficina real | Python · Flask · Docker |
