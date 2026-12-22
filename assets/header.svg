@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Lucas Paton — Redes · Backend · Infraestrutura">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Lucas Paton — IA aplicada · Automação · Redes/NOC · Dados · Backend">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1622"/>
@@ -27,8 +27,8 @@
     <clipPath id="card"><rect width="1200" height="260" rx="16"/></clipPath>
     <clipPath id="type">
       <rect x="70" y="136" height="36" width="0">
-        <animate attributeName="width" from="0" to="600" begin=".4s" dur="1.8s" fill="freeze" calcMode="discrete"
-          values="0;28;56;84;112;140;168;196;224;252;280;308;336;364;392;420;600"
+        <animate attributeName="width" from="0" to="724" begin=".4s" dur="1.8s" fill="freeze" calcMode="discrete"
+          values="0;47;94;141;188;235;282;329;375;422;469;516;563;610;657;704;724"
           keyTimes="0;.0625;.125;.1875;.25;.3125;.375;.4375;.5;.5625;.625;.6875;.75;.8125;.875;.9375;1"/>
       </rect>
     </clipPath>
@@ -93,11 +93,11 @@
       <animate attributeName="opacity" from="0" to="1" dur=".6s" fill="freeze"/>
     </text>
     <g clip-path="url(#type)">
-      <text x="74" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#2DD4BF" letter-spacing="2">REDES · BACKEND · INFRAESTRUTURA</text>
+      <text x="74" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#2DD4BF" letter-spacing="2">IA APLICADA · AUTOMAÇÃO · REDES/NOC · DADOS · BACKEND</text>
     </g>
     <rect x="76" y="143" width="3" height="24" fill="#2DD4BF">
       <animate attributeName="x" begin=".4s" dur="1.8s" fill="freeze" calcMode="discrete"
-        values="76;102;130;158;186;214;242;270;298;326;354;382;410;438;466;494;516"
+        values="76;120;164;208;252;296;340;384;428;472;516;560;604;648;692;736;778"
         keyTimes="0;.0625;.125;.1875;.25;.3125;.375;.4375;.5;.5625;.625;.6875;.75;.8125;.875;.9375;1"/>
       <animate attributeName="opacity" values="1;0;1;0;1;0;1;0" dur="4s" fill="freeze" calcMode="discrete"/>
     </rect>
