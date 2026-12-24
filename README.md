@@ -13,7 +13,7 @@
 
 ## Sobre
 
-Analista de Operações e Redes Jr. e estudante de Computação na **FAESA**.
+Analista de Operações e Redes Jr. e estudante de **Ciência da Computação** na **FAESA**.
 Trabalho onde software encontra rede e servidor: backend, coletores de dados,
 automação e monitoramento de roteadores MikroTik.
 
@@ -42,7 +42,8 @@ automação e monitoramento de roteadores MikroTik.
 
 ### Atualmente
 
-- Construindo projetos abertos que provam na prática o que uso no dia a dia (veja os destaques abaixo)
+- Cursando Ciência da Computação na FAESA
+- Trabalhando em diversos projetos: pessoais, da faculdade e em colaboração (veja os destaques abaixo)
 - Estudando para as certificações AWS Cloud Practitioner e ITIL 4 Foundation
 
 ---
@@ -171,7 +172,7 @@ automação e monitoramento de roteadores MikroTik.
 
 | Curso | Instituição |
 |:---|:---|
-| Computação (em andamento) | FAESA — Vitória, ES |
+| Ciência da Computação (em andamento) | FAESA — Vitória, ES |
 | Técnico em Informática | CEET Vasco Coutinho |
 | Técnico em Jogos Digitais | SENAI — Vitória, ES |
 | Técnico em Eletrotécnica | SENAI — Araçás |
