@@ -180,5 +180,5 @@ automação e monitoramento de roteadores MikroTik.
 ---
 
 <div align="center">
-  <sub>Aberto a oportunidades em Redes, Infraestrutura e Backend · Vitória, ES · Brasil</sub>
+  <sub>Aberto a oportunidades em Redes, Infraestrutura, Automação e Backend · Vitória, ES · Brasil</sub>
 </div>
