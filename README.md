@@ -20,7 +20,7 @@ backend em Python, bancos de dados e monitoramento de roteadores MikroTik.
 ### Atualmente
 
 - Cursando Ciência da Computação na FAESA
-- Trabalhando agora em: [Portal Acadêmico](https://github.com/LucasPaton/portal-academico) · [Eco](https://github.com/LucasPaton/eco-noc-copilot) · [Suindara](https://github.com/LucasPaton/suindara-atendimento-leads)
+- Trabalhando agora em: [Casquinha](https://github.com/LucasPaton/casquinha-pedidos-aws) · [Portal Acadêmico](https://github.com/LucasPaton/portal-academico) · [Eco](https://github.com/LucasPaton/eco-noc-copilot) · [Suindara](https://github.com/LucasPaton/suindara-atendimento-leads)
 - Estudando para as certificações AWS Cloud Practitioner e ITIL 4 Foundation
 
 ---
@@ -30,9 +30,23 @@ backend em Python, bancos de dados e monitoramento de roteadores MikroTik.
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <a href="https://github.com/LucasPaton/casquinha-pedidos-aws"><img src="https://raw.githubusercontent.com/LucasPaton/casquinha-pedidos-aws/main/docs/banner.svg" alt="Casquinha" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/casquinha-pedidos-aws">Casquinha</a></b> · <a href="https://x9h9vm0r82.execute-api.us-east-1.amazonaws.com/docs">API no ar</a><br/>
+      Pedidos de uma lanchonete de frutos do mar, serverless e no ar na AWS: o cliente pede, a API responde na hora e a cozinha trabalha a partir de uma fila. Se algo falha 3 vezes, vai para a DLQ e um alarme avisa por e-mail. Login por grupos, pedido sem duplicar, infraestrutura em Terraform, deploy sem chave guardada e custo perto de zero.<br/>
+      <sub>Python · AWS Lambda · API Gateway · DynamoDB · SQS · S3 · Cognito · Terraform</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasPaton/suindara-atendimento-leads"><img src="https://raw.githubusercontent.com/LucasPaton/suindara-atendimento-leads/main/docs/banner.svg" alt="Suindara" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/suindara-atendimento-leads">Suindara</a></b><br/>
+      A coruja de balcão: atende pela base da loja com RAG, passa para humano e qualifica leads.<br/>
+      <sub>Python · FastAPI · PostgreSQL + pgvector</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/LucasPaton/portal-academico"><img src="https://raw.githubusercontent.com/LucasPaton/portal-academico/main/docs/banner.svg" alt="Portal Acadêmico" width="100%" /></a>
       <br/><b><a href="https://github.com/LucasPaton/portal-academico">Portal Acadêmico</a></b><br/>
-      Nasceu de situações reais da faculdade: um portal para aliviar a rotina de alunos e professores, com turmas, chamada, notas, questionários, painéis e boletim em PDF, autorização por papel no servidor, testes e CI. Próxima etapa: uma IA que ajuda nos estudos, com tutor da turma, gerador de questões e alerta de risco.<br/>
+      Nasceu de situações reais do curso técnico de informática: turmas, chamada, notas, questionários, painéis e boletim em PDF, com autorização por papel, testes e CI. Próxima etapa: IA que ajuda nos estudos.<br/>
       <sub>Next.js · TypeScript · PostgreSQL · Docker</sub>
     </td>
   </tr>
@@ -44,24 +58,10 @@ backend em Python, bancos de dados e monitoramento de roteadores MikroTik.
       <sub>Python · FastAPI · SQLite · LLM opcional · n8n</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/LucasPaton/suindara-atendimento-leads"><img src="https://raw.githubusercontent.com/LucasPaton/suindara-atendimento-leads/main/docs/banner.svg" alt="Suindara" width="100%" /></a>
-      <br/><b><a href="https://github.com/LucasPaton/suindara-atendimento-leads">Suindara</a></b><br/>
-      A coruja de balcão: atende pela base da loja com RAG, passa para humano e qualifica leads.<br/>
-      <sub>Python · FastAPI · PostgreSQL + pgvector</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/LucasPaton/triagem-chamados-ia"><img src="https://raw.githubusercontent.com/LucasPaton/triagem-chamados-ia/main/docs/banner.svg" alt="Triagem de Chamados com IA" width="100%" /></a>
       <br/><b><a href="https://github.com/LucasPaton/triagem-chamados-ia">Triagem de Chamados com IA</a></b><br/>
-      Triagem de chamados com n8n e LLM, plano B por regras e escalonamento automático.<br/>
+      Chamados de suporte classificados no n8n por LLM, com plano B por regras e os urgentes escalados para o N2.<br/>
       <sub>n8n · Python · FastAPI</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/LucasPaton/gestao-pedidos-aws"><img src="https://raw.githubusercontent.com/LucasPaton/gestao-pedidos-aws/main/docs/banner.svg" alt="Gestão de Pedidos com Filas na AWS" width="100%" /></a>
-      <br/><b><a href="https://github.com/LucasPaton/gestao-pedidos-aws">Gestão de Pedidos com Filas na AWS</a></b><br/>
-      API de pedidos com fila SQS, novas tentativas, DLQ e processamento sem duplicar.<br/>
-      <sub>Python · FastAPI · AWS SQS · Terraform</sub>
     </td>
   </tr>
   <tr>
@@ -125,7 +125,7 @@ Infraestrutura, redes e help desk ficam nos **repositórios fixados** logo abaix
 
 **Cloud, dados e serviços**
 
-![AWS SQS](https://img.shields.io/badge/AWS%20SQS-0F1D2E?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS%20Lambda%20%C2%B7%20DynamoDB%20%C2%B7%20SQS-0F1D2E?style=flat-square)
 ![Terraform](https://img.shields.io/badge/Terraform-0F1D2E?style=flat-square&logo=terraform&logoColor=2DD4BF)
 ![Power BI](https://img.shields.io/badge/Power%20BI-0F1D2E?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-0F1D2E?style=flat-square&logo=streamlit&logoColor=2DD4BF)
