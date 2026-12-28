@@ -14,8 +14,8 @@
 ## Sobre
 
 Analista de Operações e Redes Jr. e estudante de **Ciência da Computação** na **FAESA**.
-Trabalho onde software encontra rede e servidor: backend, coletores de dados,
-automação e monitoramento de roteadores MikroTik.
+Trabalho onde software encontra rede e servidor: IA aplicada, automação com n8n,
+backend em Python, bancos de dados e monitoramento de roteadores MikroTik.
 
 ### Atualmente
 
@@ -82,7 +82,7 @@ automação e monitoramento de roteadores MikroTik.
 
 ### Outros projetos
 
-Infraestrutura, redes e help desk estão nos **repositórios fixados** logo abaixo (NOCturno, [Central N1](https://github.com/LucasPaton/central-n1-helpdesk-glpi), Telemetria MikroTik, Laboratório de redes, Portal Acadêmico e Assistente UBS).
+Infraestrutura, redes e help desk ficam nos **repositórios fixados** logo abaixo: [NOCturno](https://github.com/LucasPaton/nocturno-monitoramento-zabbix) (monitoramento com Zabbix e Grafana), [Central N1](https://github.com/LucasPaton/central-n1-helpdesk-glpi) (help desk GLPI), [Telemetria MikroTik](https://github.com/LucasPaton/telemetria-mikrotik-demo), [Laboratório de redes](https://github.com/LucasPaton/lab-containerlab-redes) e o [Assistente UBS](https://github.com/MatheusPas/Projeto_Integrador4_AV_de_UBS) (IA com RAG, em colaboração).
 
 - [Sistema de OS para oficina](https://github.com/LucasPaton/oficina-os-demo): demo de um sistema em produção numa oficina real
 - Dados e front-end: [C3_BI](https://github.com/LucasPaton/C3_BI) · [SistemaWebB](https://github.com/LucasPaton/SistemaWebB) · [Just Dance AI](https://github.com/MatheusPas/JustDance-AI---DeepLearn) · [GOMOS](https://github.com/LucasPaton/TrabalhoFinalWebVasco) · [análise de dados com ML](https://github.com/MatheusPas/NotebooksC3Analise)
@@ -165,5 +165,5 @@ Infraestrutura, redes e help desk estão nos **repositórios fixados** logo abai
 ---
 
 <div align="center">
-  <sub>Aberto a oportunidades em Redes, Infraestrutura, Automação e Backend · Vitória, ES · Brasil</sub>
+  <sub>Aberto a oportunidades em IA aplicada, Automação, Dados, Backend e Redes · Vitória, ES · Brasil</sub>
 </div>
