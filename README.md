@@ -53,8 +53,8 @@ automação e monitoramento de roteadores MikroTik.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/LucasPaton/triagia-chamados-n8n"><img src="https://raw.githubusercontent.com/LucasPaton/triagia-chamados-n8n/main/docs/banner.svg" alt="TriagIA" width="100%" /></a>
-      <br/><b><a href="https://github.com/LucasPaton/triagia-chamados-n8n">TriagIA</a></b><br/>
+      <a href="https://github.com/LucasPaton/triagem-chamados-ia"><img src="https://raw.githubusercontent.com/LucasPaton/triagem-chamados-ia/main/docs/banner.svg" alt="Triagem de Chamados com IA" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/triagem-chamados-ia">Triagem de Chamados com IA</a></b><br/>
       Triagem de chamados com n8n e LLM, plano B por regras e escalonamento automático.<br/>
       <sub>n8n · Python · FastAPI</sub>
     </td>
@@ -67,8 +67,8 @@ automação e monitoramento de roteadores MikroTik.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/LucasPaton/refila-pedidos-aws"><img src="https://raw.githubusercontent.com/LucasPaton/refila-pedidos-aws/main/docs/banner.svg" alt="ReFila" width="100%" /></a>
-      <br/><b><a href="https://github.com/LucasPaton/refila-pedidos-aws">ReFila</a></b><br/>
+      <a href="https://github.com/LucasPaton/gestao-pedidos-aws"><img src="https://raw.githubusercontent.com/LucasPaton/gestao-pedidos-aws/main/docs/banner.svg" alt="Gestão de Pedidos com Filas na AWS" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/gestao-pedidos-aws">Gestão de Pedidos com Filas na AWS</a></b><br/>
       API de pedidos com fila SQS, novas tentativas, DLQ e processamento sem duplicar.<br/>
       <sub>Python · FastAPI · AWS SQS · Terraform</sub>
     </td>
