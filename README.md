@@ -20,7 +20,7 @@ automação e monitoramento de roteadores MikroTik.
 ### Atualmente
 
 - Cursando Ciência da Computação na FAESA
-- Trabalhando em diversos projetos: pessoais, da faculdade e em colaboração (veja os destaques abaixo)
+- Trabalhando agora em: [Portal Acadêmico](https://github.com/LucasPaton/portal-academico) · [Eco](https://github.com/LucasPaton/eco-noc-copilot) · [Suindara](https://github.com/LucasPaton/suindara-atendimento-leads)
 - Estudando para as certificações AWS Cloud Practitioner e ITIL 4 Foundation
 
 ---
@@ -28,6 +28,14 @@ automação e monitoramento de roteadores MikroTik.
 ## Destaques
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/LucasPaton/portal-academico"><img src="https://raw.githubusercontent.com/LucasPaton/portal-academico/main/docs/banner.svg" alt="Portal Acadêmico" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/portal-academico">Portal Acadêmico</a></b> · o projeto mais completo<br/>
+      Next.js e PostgreSQL: turmas, chamada, notas, questionários, painéis e boletim em PDF, com autorização por papel no servidor, testes e CI.<br/>
+      <sub>Next.js · TypeScript · PostgreSQL · Docker</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/LucasPaton/eco-noc-copilot"><img src="https://raw.githubusercontent.com/LucasPaton/eco-noc-copilot/main/docs/banner.svg" alt="Eco" width="100%" /></a>
