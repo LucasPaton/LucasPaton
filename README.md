@@ -66,14 +66,14 @@ backend em Python, bancos de dados e monitoramento de roteadores MikroTik.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/LucasPaton/fibrabi-banda-larga-powerbi"><img src="https://raw.githubusercontent.com/LucasPaton/fibrabi-banda-larga-powerbi/main/docs/banner.svg" alt="FibraBI" width="100%" /></a>
-      <br/><b><a href="https://github.com/LucasPaton/fibrabi-banda-larga-powerbi">FibraBI</a></b> · <a href="https://fibrabi.streamlit.app">abrir painel</a><br/>
+      <a href="https://github.com/LucasPaton/fibrabi-banda-larga-powerbi"><img src="https://raw.githubusercontent.com/LucasPaton/fibrabi-banda-larga-powerbi/main/docs/banner.svg" alt="Painel de Banda Larga do ES" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/fibrabi-banda-larga-powerbi">Painel de Banda Larga do ES</a></b> · <a href="https://fibrabi.streamlit.app">abrir painel</a><br/>
       Banda larga fixa no ES com dados abertos da Anatel: ETL, modelo estrela e mapa.<br/>
       <sub>Python · Streamlit · Power BI</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/LucasPaton/postgres-provedor-rede"><img src="https://raw.githubusercontent.com/LucasPaton/postgres-provedor-rede/main/docs/banner.svg" alt="Banco de dados de provedor" width="100%" /></a>
-      <br/><b><a href="https://github.com/LucasPaton/postgres-provedor-rede">Banco de dados de provedor</a></b><br/>
+      <a href="https://github.com/LucasPaton/postgres-provedor-rede"><img src="https://raw.githubusercontent.com/LucasPaton/postgres-provedor-rede/main/docs/banner.svg" alt="Banco de Dados para Provedor de Internet" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/postgres-provedor-rede">Banco de Dados para Provedor de Internet</a></b><br/>
       Topologia em grafo com CTE recursiva, métricas com BRIN, RLS e 57 testes no CI.<br/>
       <sub>PostgreSQL · PL/pgSQL</sub>
     </td>
