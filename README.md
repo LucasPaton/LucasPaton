@@ -19,23 +19,45 @@ automação e monitoramento de roteadores MikroTik.
 
 <table>
   <tr>
-    <th align="left" width="50%">Redes e infraestrutura</th>
-    <th align="left" width="50%">Backend e web</th>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasPaton/eco-noc-copilot"><img src="https://raw.githubusercontent.com/LucasPaton/eco-noc-copilot/main/docs/banner.svg" alt="Eco" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/eco-noc-copilot">Eco</a></b><br/>
+      O morcego do turno da noite: junta alertas em incidentes, mede o impacto e sugere os próximos passos com base em runbooks.<br/>
+      <sub>Python · FastAPI · SQLite · LLM opcional · n8n</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasPaton/suindara-atendimento-leads"><img src="https://raw.githubusercontent.com/LucasPaton/suindara-atendimento-leads/main/docs/banner.svg" alt="Suindara" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/suindara-atendimento-leads">Suindara</a></b><br/>
+      A coruja de balcão: atende pela base da loja com RAG, passa para humano e qualifica leads.<br/>
+      <sub>Python · FastAPI · PostgreSQL + pgvector</sub>
+    </td>
   </tr>
   <tr>
-    <td valign="top">
-      Configuração e automação de roteadores MikroTik RouterOS<br/>
-      Telemetria de frota com coletor concorrente e watchdog<br/>
-      Monitoramento com Zabbix e Grafana (agente e SNMP)<br/>
-      Firmware de módulos e Raspberry Pi em campo<br/>
-      Laboratórios de rede testados em CI (Containerlab)
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasPaton/triagem-chamados-ia"><img src="https://raw.githubusercontent.com/LucasPaton/triagem-chamados-ia/main/docs/banner.svg" alt="Triagem de Chamados com IA" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/triagem-chamados-ia">Triagem de Chamados com IA</a></b><br/>
+      Triagem de chamados com n8n e LLM, plano B por regras e escalonamento automático.<br/>
+      <sub>n8n · Python · FastAPI</sub>
     </td>
-    <td valign="top">
-      Sistemas internos em PHP, Python e TypeScript<br/>
-      PostgreSQL e MySQL, modelagem e ETL<br/>
-      Next.js com testes, CI e Docker<br/>
-      Automação com n8n e IA (LLM com plano B por regras)<br/>
-      IA aplicada com RAG em produção
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasPaton/gestao-pedidos-aws"><img src="https://raw.githubusercontent.com/LucasPaton/gestao-pedidos-aws/main/docs/banner.svg" alt="Gestão de Pedidos com Filas na AWS" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/gestao-pedidos-aws">Gestão de Pedidos com Filas na AWS</a></b><br/>
+      API de pedidos com fila SQS, novas tentativas, DLQ e processamento sem duplicar.<br/>
+      <sub>Python · FastAPI · AWS SQS · Terraform</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasPaton/fibrabi-banda-larga-powerbi"><img src="https://raw.githubusercontent.com/LucasPaton/fibrabi-banda-larga-powerbi/main/docs/banner.svg" alt="FibraBI" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/fibrabi-banda-larga-powerbi">FibraBI</a></b> · <a href="https://fibrabi.streamlit.app">abrir painel</a><br/>
+      Banda larga fixa no ES com dados abertos da Anatel: ETL, modelo estrela e mapa.<br/>
+      <sub>Python · Streamlit · Power BI</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LucasPaton/postgres-provedor-rede"><img src="https://raw.githubusercontent.com/LucasPaton/postgres-provedor-rede/main/docs/banner.svg" alt="Banco de dados de provedor" width="100%" /></a>
+      <br/><b><a href="https://github.com/LucasPaton/postgres-provedor-rede">Banco de dados de provedor</a></b><br/>
+      Topologia em grafo com CTE recursiva, métricas com BRIN, RLS e 57 testes no CI.<br/>
+      <sub>PostgreSQL · PL/pgSQL</sub>
     </td>
   </tr>
 </table>
@@ -111,10 +133,9 @@ automação e monitoramento de roteadores MikroTik.
 
 ### Outros projetos
 
-- [Laboratório de redes](https://github.com/LucasPaton/lab-containerlab-redes): roteamento, NAT e falhas com 11 testes no CI · [resultados](https://lucaspaton.github.io/lab-containerlab-redes/)
-- [Portal Acadêmico](https://github.com/LucasPaton/portal-academico): papéis, regras de aprovação, testes, CI e Docker em Next.js
+Infraestrutura, redes e help desk estão nos **repositórios fixados** logo abaixo (NOCturno, SuporTI, Telemetria MikroTik, Laboratório de redes, Portal Acadêmico e Assistente UBS).
+
 - [Sistema de OS para oficina](https://github.com/LucasPaton/oficina-os-demo): demo de um sistema em produção numa oficina real
-- [Assistente de medicamentos UBS](https://github.com/MatheusPas/Projeto_Integrador4_AV_de_UBS): IA com RAG e deploy, fui o maior contribuidor · [no ar](https://assistente-ubs-vitoria.onrender.com)
 - Dados e front-end: [C3_BI](https://github.com/LucasPaton/C3_BI) · [SistemaWebB](https://github.com/LucasPaton/SistemaWebB) · [Just Dance AI](https://github.com/MatheusPas/JustDance-AI---DeepLearn) · [GOMOS](https://github.com/LucasPaton/TrabalhoFinalWebVasco) · [análise de dados com ML](https://github.com/MatheusPas/NotebooksC3Analise)
 
 ---
