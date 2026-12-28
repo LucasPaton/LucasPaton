@@ -31,8 +31,8 @@ automação e monitoramento de roteadores MikroTik.
   <tr>
     <td colspan="2" valign="top">
       <a href="https://github.com/LucasPaton/portal-academico"><img src="https://raw.githubusercontent.com/LucasPaton/portal-academico/main/docs/banner.svg" alt="Portal Acadêmico" width="100%" /></a>
-      <br/><b><a href="https://github.com/LucasPaton/portal-academico">Portal Acadêmico</a></b> · o projeto mais completo<br/>
-      Next.js e PostgreSQL: turmas, chamada, notas, questionários, painéis e boletim em PDF, com autorização por papel no servidor, testes e CI.<br/>
+      <br/><b><a href="https://github.com/LucasPaton/portal-academico">Portal Acadêmico</a></b><br/>
+      Nasceu de situações reais da faculdade: um portal para aliviar a rotina de alunos e professores, com turmas, chamada, notas, questionários, painéis e boletim em PDF, autorização por papel no servidor, testes e CI. Próxima etapa: uma IA que ajuda nos estudos, com tutor da turma, gerador de questões e alerta de risco.<br/>
       <sub>Next.js · TypeScript · PostgreSQL · Docker</sub>
     </td>
   </tr>
@@ -98,9 +98,10 @@ Infraestrutura, redes e help desk estão nos **repositórios fixados** logo abai
 ![Node.js](https://img.shields.io/badge/Node.js-0F1D2E?style=flat-square&logo=nodedotjs&logoColor=2DD4BF)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0F1D2E?style=flat-square&logo=typescript&logoColor=2DD4BF)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0F1D2E?style=flat-square&logo=fastapi&logoColor=2DD4BF)
-![Flask](https://img.shields.io/badge/Flask-0F1D2E?style=flat-square&logo=flask&logoColor=2DD4BF)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F1D2E?style=flat-square&logo=postgresql&logoColor=2DD4BF)
 ![MySQL](https://img.shields.io/badge/MySQL-0F1D2E?style=flat-square&logo=mysql&logoColor=2DD4BF)
+![pgvector](https://img.shields.io/badge/pgvector-0F1D2E?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-0F1D2E?style=flat-square&logo=sqlite&logoColor=2DD4BF)
 
 **Redes e infraestrutura**
 
@@ -130,13 +131,14 @@ Infraestrutura, redes e help desk estão nos **repositórios fixados** logo abai
 ![Streamlit](https://img.shields.io/badge/Streamlit-0F1D2E?style=flat-square&logo=streamlit&logoColor=2DD4BF)
 ![GLPI · ITIL](https://img.shields.io/badge/GLPI%20%C2%B7%20ITIL-0F1D2E?style=flat-square)
 
-**Front-end e jogos**
+**Front-end e testes**
 
 ![React](https://img.shields.io/badge/React-0F1D2E?style=flat-square&logo=react&logoColor=2DD4BF)
 ![Next.js](https://img.shields.io/badge/Next.js-0F1D2E?style=flat-square&logo=nextdotjs&logoColor=2DD4BF)
 ![Tailwind](https://img.shields.io/badge/Tailwind-0F1D2E?style=flat-square&logo=tailwindcss&logoColor=2DD4BF)
-![Unity](https://img.shields.io/badge/Unity-0F1D2E?style=flat-square&logo=unity&logoColor=2DD4BF)
-![C#](https://img.shields.io/badge/C%23-0F1D2E?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-0F1D2E?style=flat-square&logo=vite&logoColor=2DD4BF)
+![Vitest](https://img.shields.io/badge/Vitest-0F1D2E?style=flat-square&logo=vitest&logoColor=2DD4BF)
+![Playwright](https://img.shields.io/badge/Playwright-0F1D2E?style=flat-square)
 
 ---
 
